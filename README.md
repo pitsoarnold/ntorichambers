@@ -1,30 +1,36 @@
-# Ntorichambers
+# Ntori Chambers — Website
 
-Use the Company profile for Context and use the logo appropriately.
+**Ntori Chambers** is a set of advocates' chambers based in Lesotho. This repository contains the source code for the chambers' official website, which presents the practice, the counsel, and the areas of law the chambers serves, and provides a direct enquiry channel for clients and instructing attorneys.
 
-This project was built with [Lovable](https://lovable.dev).
+## What it does
 
-**Live app**: https://ntorichambers.lovable.app
+- **Chambers profile** — introduces Ntori Chambers, our history, and our approach to advocacy.
+- **Practice areas** — presents the areas of law the chambers covers (e.g. civil litigation, commercial law, constitutional and administrative law, labour law, family law, criminal defence, land and property).
+- **Counsel profiles** — individual profiles for the advocates practising at the chambers, with their admissions, experience, and areas of specialisation.
+- **Legal insights** — published articles, case notes, and commentary on Lesotho law and practice.
+- **Enquiry / consultation** — allows prospective clients and instructing attorneys to contact the chambers directly.
+- **Responsive design** — optimised for desktop and mobile browsing.
 
-## Build with Lovable
+## Tech stack
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/5892fd39-9771-43b1-8d94-33c7d793a337).
+<!-- Fill in the actual stack for this repo, e.g.: -->
+- **Framework:** Next.js / React / TanStack Start / Astro / plain HTML+CSS
+- **Styling:** Tailwind CSS
+- **Hosting:** Vercel / Netlify / Cloudflare Pages / VPS
+- **Domain:** ntorichambers.co.ls (or similar)
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Getting started
 
-## Development
+```bash
+# clone the repo
+git clone <your-repo-url>
+cd ntori-chambers-website
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+# install dependencies
+npm install
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+# run locally
 npm run dev
-```
 
-## Admin authentication
-
-Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in your local `.env` file and deployment environment to enable `/admin` sign-in. `VITE_SUPABASE_ANON_KEY` is also accepted for existing projects. Use only a publishable or anon key, never a service-role or secret key. Create admin accounts through the Supabase dashboard; public sign-up is not enabled by this interface.
+# production build
+npm run build
